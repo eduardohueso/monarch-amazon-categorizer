@@ -1,0 +1,9 @@
+anthropic
+monarchmoney
+google-auth
+google-auth-oauthlib
+google-auth-httplib2
+google-api-python-client
+beautifulsoup4
+lxml
+python-dotenv
